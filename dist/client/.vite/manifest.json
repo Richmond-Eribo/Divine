@@ -1,0 +1,66 @@
+{
+  "_domain-locale-BSTm-EXt.js": {
+    "file": "assets/domain-locale-BSTm-EXt.js",
+    "name": "domain-locale"
+  },
+  "_framework-DKxZ8fTp.js": {
+    "file": "assets/framework-DKxZ8fTp.js",
+    "name": "framework",
+    "imports": [
+      "_rolldown-runtime-DF2fYuay.js"
+    ]
+  },
+  "_rolldown-runtime-DF2fYuay.js": {
+    "file": "assets/rolldown-runtime-DF2fYuay.js",
+    "name": "rolldown-runtime"
+  },
+  "_url-utils-COGn6PVT.js": {
+    "file": "assets/url-utils-COGn6PVT.js",
+    "name": "url-utils"
+  },
+  "node_modules/.pnpm/vinext@0.0.30_@vitejs+plugin-rsc@0.5.21_next@16.1.6_react-dom@19.2.4_react-server-dom-webpack_ckm7mf5zctdga6l2q2wchqqute/node_modules/vinext/dist/shims/router.js": {
+    "file": "assets/router-Bbg7oFX9.js",
+    "name": "router",
+    "src": "node_modules/.pnpm/vinext@0.0.30_@vitejs+plugin-rsc@0.5.21_next@16.1.6_react-dom@19.2.4_react-server-dom-webpack_ckm7mf5zctdga6l2q2wchqqute/node_modules/vinext/dist/shims/router.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-DF2fYuay.js",
+      "_url-utils-COGn6PVT.js",
+      "_framework-DKxZ8fTp.js",
+      "_domain-locale-BSTm-EXt.js"
+    ],
+    "dynamicImports": [
+      "_framework-DKxZ8fTp.js"
+    ]
+  },
+  "virtual:vinext-app-browser-entry": {
+    "file": "assets/index-YdenEpXp.js",
+    "name": "index",
+    "src": "virtual:vinext-app-browser-entry",
+    "isEntry": true,
+    "imports": [
+      "_rolldown-runtime-DF2fYuay.js",
+      "_url-utils-COGn6PVT.js",
+      "_framework-DKxZ8fTp.js"
+    ],
+    "dynamicImports": [
+      "virtual:vite-rsc/client-references/group/facade:virtual:cloudflare/worker-entry"
+    ]
+  },
+  "virtual:vite-rsc/client-references/group/facade:virtual:cloudflare/worker-entry": {
+    "file": "assets/worker-entry-CyIxNEPE.js",
+    "name": "worker-entry",
+    "src": "virtual:vite-rsc/client-references/group/facade:virtual:cloudflare/worker-entry",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-DF2fYuay.js",
+      "virtual:vinext-app-browser-entry",
+      "_url-utils-COGn6PVT.js",
+      "_framework-DKxZ8fTp.js",
+      "_domain-locale-BSTm-EXt.js"
+    ],
+    "dynamicImports": [
+      "node_modules/.pnpm/vinext@0.0.30_@vitejs+plugin-rsc@0.5.21_next@16.1.6_react-dom@19.2.4_react-server-dom-webpack_ckm7mf5zctdga6l2q2wchqqute/node_modules/vinext/dist/shims/router.js"
+    ]
+  }
+}
